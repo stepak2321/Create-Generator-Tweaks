@@ -1,0 +1,14 @@
+{
+  "itemGroup.creategeneratortweaks": "Create: Generator Tweaks",
+  "block.creategeneratortweaks.example_block": "Example Block",
+  "item.creategeneratortweaks.example_item": "Example Item",
+
+  "creategeneratortweaks.configuration.title": "Create: Generator Tweaks Configs",
+  "creategeneratortweaks.configuration.section.creategeneratortweaks.common.toml": "Create: Generator Tweaks Configs",
+  "creategeneratortweaks.configuration.section.creategeneratortweaks.common.toml.title": "Create: Generator Tweaks Configs",
+  "creategeneratortweaks.configuration.items": "Item List",
+  "creategeneratortweaks.configuration.logDirtBlock": "Log Dirt Block",
+  "creategeneratortweaks.configuration.magicNumberIntroduction": "Magic Number Text",
+  "creategeneratortweaks.configuration.magicNumber": "Magic Number",
+  "item.creategeneratortweaks.expert_goggles": "Expert's Goggles"
+}

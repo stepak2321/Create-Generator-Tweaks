@@ -1,0 +1,15 @@
+{
+  "required":  true,
+  "package":  "net.stepak2321.creategeneratortweaks.mixin",
+  "compatibilityLevel":  "JAVA_21",
+  "mixins":  [
+    "DieselEngineBlockEntityMixin",
+    "HugeDieselEngineBlockEntityMixin",
+    "ModularDieselEngineBlockEntityMixin",
+    "PoweredEngineShaftBlockEntityMixin",
+    "GeneratingKineticBlockEntityTooltipMixin"
+  ],
+  "injectors":  {
+    "defaultRequire":  1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    "CDC",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "create:brass_sheet"
+    },
+    "C": {
+      "item": "create:precision_mechanism"
+    },
+    "D": {
+      "item": "create:goggles"
+    }
+  },
+  "result": {
+    "id": "creategeneratortweaks:expert_goggles",
+    "count": 1
+  }
+}

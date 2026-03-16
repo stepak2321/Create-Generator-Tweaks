@@ -1,0 +1,83 @@
+# This is a neoforge.mods.toml file. It contains metadata for loading mods.
+
+modLoader="javafml" #mandatory
+loaderVersion="[1,)" #mandatory
+
+# The license for your mod
+license="MIT" #mandatory
+
+# Optional: Issue tracker URL
+#issueTrackerURL="https://github.com/boier/CreateGeneratorTweaks/issues"
+
+[[mods]] #mandatory
+modId="creategeneratortweaks" #mandatory
+version="1.0.0" #mandatory
+displayName="Create: Generator Tweaks" #mandatory
+
+# Optional: JSON update URL
+#updateJSONURL="https://example.com/updates.json" #optional
+
+# Optional: Homepage URL
+displayURL="https://modrinth.com/mod/create-generator-tweaks" #optional
+
+# Optional: Logo file in JAR root
+#logoFile="creategeneratortweaks.png" #optional
+
+# Optional: Credits
+credits="stepak2321, Lukyn9999" #optional
+
+# Authors (can include usernames)
+authors="stepak2321 (stepak :3), Lukyn9999" #optional
+
+# Description (multi-line)
+description='''
+Create: Generator Tweaks
+A small Create addon that improves generator info and adds analog redstone control for Create Diesel Generators (CDG, optional).
+
+Features:
+- Analog Engine Control (CDG, optional): Scales engine RPM by analog redstone power (0-15).
+- Expert's Goggles: Shows extra CDG engine tooltip lines (power + fuel usage) and still enables Create's goggle overlay.
+- Create Generators: Adds goggle tooltip speed lines (Current Speed + Generated Speed).
+
+Configuration:
+- Client (tooltip toggles): config/creategeneratortweaks-client.toml
+  - client.engineGoggleLines
+  - client.generatorGoggleSpeedLines
+- Server/World (gameplay, synced to clients): config/creategeneratortweaks-server.toml
+  - server.analogRedstoneForCdgEngines
+  - server.cdgEngineStressMode (VANILLA / CONSTANT / SCALED)
+  - server.engineOffRedParticles
+  - server.engineOffParticleIntervalTicks
+  - server.engineOffParticleCount
+
+How to change config:
+- Singleplayer: edit the files above, then restart the world (or restart the game).
+- Dedicated server: edit config/creategeneratortweaks-server.toml, then restart the server.
+
+Requirements:
+- Create
+- Create Diesel Generators (optional)
+'''
+
+[[mixins]]
+config="creategeneratortweaks.mixins.json"
+
+[[dependencies.creategeneratortweaks]] #optional
+modId="neoforge" #mandatory
+type="required" #mandatory
+versionRange="[21.1.219,)" #mandatory
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.creategeneratortweaks]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,)" #minimum Minecraft version
+ordering="NONE"
+side="BOTH"
+[[dependencies.creategeneratortweaks]]
+modId="create"
+type="required"
+versionRange="[6.0.0,)"
+ordering="NONE"
+side="BOTH"
